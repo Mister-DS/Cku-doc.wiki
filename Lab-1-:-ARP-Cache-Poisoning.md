@@ -21,8 +21,6 @@ Le protocole ARP est "sans état" (stateless) et ne possède pas de mécanisme d
 
 ![Infrastructure](https://github.com/user-attachments/assets/ffe091cc-3d1f-4b4d-b044-1542ede515c4)
 
-> *Schéma tiré du cours de Sécurité de Laurent Schalkwijk (2025)*
-
 ---
 
 ## 1. Vérification avant l'attaque
@@ -155,7 +153,3 @@ Le chiffrement ne bloque pas l'attaque ARP, mais il la rend **inutile**.
 ### 4. Surveillance (Monitoring)
 
 Des outils comme **Arpwatch** ou **XArp** surveillent le réseau et envoient une alerte aux administrateurs si une adresse MAC change pour une adresse IP donnée. Cela permet de détecter l'attaque, mais pas forcément de la bloquer instantanément.
-
----
-
-**Document réalisé dans le cadre du cours de Sécurité Réseau - EPHEC Louvain-La-Neuve**
