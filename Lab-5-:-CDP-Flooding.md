@@ -86,3 +86,5 @@ Il y a une surcharge du CPU dès le lancement de l'attaque, pour ça il suffit d
 ![CPU Overload](https://github.com/user-attachments/assets/62b1bf79-3a0e-45ca-bd31-956de334fc47)
 
 > On peut observer une surcharge du CPU
+
+Pour se protéger, il suffit de désactiver le protocole CDP sur le plus de machines possibles 
